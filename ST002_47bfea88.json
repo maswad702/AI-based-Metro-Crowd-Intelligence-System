@@ -1,0 +1,41 @@
+{
+  "station_id": "ST002",
+  "station_name": "MG_Road",
+  "session_id": "47bfea88",
+  "processing_status": "completed",
+  "active_gate": "G2",
+  "session_start": "2025-06-16T18:12:08.553169",
+  "gates": {
+    "G1": {
+      "status": "waiting",
+      "timestamp": "2025-06-16T18:12:08.553169",
+      "current_count": 0,
+      "total_unique": 0,
+      "fall_incidents_today": 0,
+      "wheelchair_count": 0,
+      "total_wheelchairs": 0,
+      "gait_issues_count": 0,
+      "total_gait_issues": 0,
+      "last_updated": "2025-06-16T18:12:08.553169",
+      "fall_history": [],
+      "wheelchair_history": [],
+      "gait_issues_history": []
+    },
+    "G2": {
+      "status": "completed",
+      "timestamp": "2025-06-16T18:12:08.553169",
+      "current_count": 1,
+      "total_unique": 1,
+      "fall_incidents_today": 0,
+      "wheelchair_count": 0,
+      "total_wheelchairs": 0,
+      "gait_issues_count": 0,
+      "total_gait_issues": 0,
+      "last_updated": "2025-06-16T18:13:08.573981",
+      "fall_history": [],
+      "wheelchair_history": [],
+      "gait_issues_history": []
+    }
+  },
+  "session_end": "2025-06-16T18:13:07.506367"
+}

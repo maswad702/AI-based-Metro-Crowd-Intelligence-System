@@ -1,0 +1,647 @@
+{
+  "station_id": "STATION_001",
+  "last_updated": "2025-06-07T11:37:00.588847",
+  "gates": {
+    "GATE_A1": {
+      "gate_id": "GATE_A1",
+      "status": "inactive",
+      "current_people_count": 3,
+      "total_unique_people": 8,
+      "fall_status": "fall_detected",
+      "total_falls_detected": 5,
+      "session_start_time": "2025-06-07T11:34:00.627436",
+      "last_activity_time": "2025-06-07T11:37:00.588847",
+      "fall_history": [
+        {
+          "incident_id": "1c3907e6-46ee-4de3-b641-63e935472e76",
+          "timestamp": "2025-06-07T11:36:27.299599",
+          "detection_info": "Body horizontal, Aspect ratio change, Consistent descent",
+          "severity": "high",
+          "resolved": false
+        },
+        {
+          "incident_id": "bd98a5dd-7c43-4ee1-842f-bea7c3f90372",
+          "timestamp": "2025-06-07T11:36:30.795084",
+          "detection_info": "High velocity, Consistent descent",
+          "severity": "high",
+          "resolved": false
+        },
+        {
+          "incident_id": "9828eab8-e127-4bcf-983a-6eda46b7b639",
+          "timestamp": "2025-06-07T11:36:53.880658",
+          "detection_info": "High velocity, Aspect ratio change, Consistent descent",
+          "severity": "high",
+          "resolved": false
+        },
+        {
+          "incident_id": "c4464140-af4a-4b4d-9ad4-7ab8d8c09942",
+          "timestamp": "2025-06-07T11:36:56.491081",
+          "detection_info": "Body horizontal, Aspect ratio change",
+          "severity": "high",
+          "resolved": false
+        },
+        {
+          "incident_id": "5e64e96d-2e0d-4335-bb45-53041185be24",
+          "timestamp": "2025-06-07T11:36:58.212610",
+          "detection_info": "Body horizontal, Aspect ratio change",
+          "severity": "high",
+          "resolved": false
+        }
+      ],
+      "people_history": [
+        {
+          "timestamp": "2025-06-07T11:34:11.245498",
+          "current_count": 0,
+          "total_unique": 0
+        },
+        {
+          "timestamp": "2025-06-07T11:34:13.501617",
+          "current_count": 0,
+          "total_unique": 0
+        },
+        {
+          "timestamp": "2025-06-07T11:34:14.573007",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:15.744537",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:17.028536",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:18.603191",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:19.983460",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:21.196051",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:22.365095",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:23.512826",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:24.867776",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:26.062404",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:27.165040",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:28.426703",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:29.959764",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:31.197181",
+          "current_count": 13,
+          "total_unique": 13
+        },
+        {
+          "timestamp": "2025-06-07T11:34:32.649706",
+          "current_count": 14,
+          "total_unique": 14
+        },
+        {
+          "timestamp": "2025-06-07T11:34:34.559223",
+          "current_count": 14,
+          "total_unique": 14
+        },
+        {
+          "timestamp": "2025-06-07T11:34:36.011151",
+          "current_count": 15,
+          "total_unique": 15
+        },
+        {
+          "timestamp": "2025-06-07T11:34:38.149628",
+          "current_count": 15,
+          "total_unique": 15
+        },
+        {
+          "timestamp": "2025-06-07T11:34:40.001346",
+          "current_count": 15,
+          "total_unique": 15
+        },
+        {
+          "timestamp": "2025-06-07T11:34:41.675348",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:43.105502",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:44.499865",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:45.915152",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:47.330301",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:48.459761",
+          "current_count": 16,
+          "total_unique": 16
+        },
+        {
+          "timestamp": "2025-06-07T11:34:49.609767",
+          "current_count": 18,
+          "total_unique": 18
+        },
+        {
+          "timestamp": "2025-06-07T11:35:50.408795",
+          "current_count": 0,
+          "total_unique": 0
+        },
+        {
+          "timestamp": "2025-06-07T11:35:50.996463",
+          "current_count": 0,
+          "total_unique": 0
+        },
+        {
+          "timestamp": "2025-06-07T11:35:51.642304",
+          "current_count": 1,
+          "total_unique": 1
+        },
+        {
+          "timestamp": "2025-06-07T11:35:53.301689",
+          "current_count": 1,
+          "total_unique": 1
+        },
+        {
+          "timestamp": "2025-06-07T11:35:54.487275",
+          "current_count": 1,
+          "total_unique": 1
+        },
+        {
+          "timestamp": "2025-06-07T11:35:55.236812",
+          "current_count": 0,
+          "total_unique": 1
+        },
+        {
+          "timestamp": "2025-06-07T11:35:56.144456",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:35:56.708471",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:35:57.732473",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:35:58.320556",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:35:59.223481",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:35:59.995484",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:36:00.695871",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:36:01.412363",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:36:02.191367",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:36:02.937904",
+          "current_count": 2,
+          "total_unique": 2
+        },
+        {
+          "timestamp": "2025-06-07T11:36:03.682170",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:04.388128",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:05.098129",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:05.931489",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:06.652254",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:07.367253",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:08.035731",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:08.942400",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:09.735854",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:10.509006",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:11.191079",
+          "current_count": 3,
+          "total_unique": 3
+        },
+        {
+          "timestamp": "2025-06-07T11:36:11.916704",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:12.719235",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:13.355235",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:14.074638",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:14.805640",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:15.382170",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:16.082171",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:16.789329",
+          "current_count": 4,
+          "total_unique": 4
+        },
+        {
+          "timestamp": "2025-06-07T11:36:17.501507",
+          "current_count": 4,
+          "total_unique": 5
+        },
+        {
+          "timestamp": "2025-06-07T11:36:18.187189",
+          "current_count": 4,
+          "total_unique": 5
+        },
+        {
+          "timestamp": "2025-06-07T11:36:18.852191",
+          "current_count": 5,
+          "total_unique": 6
+        },
+        {
+          "timestamp": "2025-06-07T11:36:19.652767",
+          "current_count": 5,
+          "total_unique": 6
+        },
+        {
+          "timestamp": "2025-06-07T11:36:20.343911",
+          "current_count": 5,
+          "total_unique": 6
+        },
+        {
+          "timestamp": "2025-06-07T11:36:21.092517",
+          "current_count": 5,
+          "total_unique": 6
+        },
+        {
+          "timestamp": "2025-06-07T11:36:21.852856",
+          "current_count": 5,
+          "total_unique": 6
+        },
+        {
+          "timestamp": "2025-06-07T11:36:22.628233",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:23.437959",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:24.168276",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:24.912380",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:25.709187",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:26.438503",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:27.295600",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:28.218309",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:28.941456",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:29.840078",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:30.786081",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:31.942219",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:32.953290",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:33.929807",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:35.040725",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:35.895378",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:36.742924",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:37.759175",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:38.892118",
+          "current_count": 6,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:39.976121",
+          "current_count": 5,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:40.973327",
+          "current_count": 5,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:42.051409",
+          "current_count": 5,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:43.269412",
+          "current_count": 5,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:44.077995",
+          "current_count": 4,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:44.978530",
+          "current_count": 4,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:45.626563",
+          "current_count": 4,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:46.260568",
+          "current_count": 4,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:46.870125",
+          "current_count": 4,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:47.508707",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:48.042807",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:48.753181",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:49.348230",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:50.026328",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:50.641332",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:51.108329",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:51.724339",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:52.311601",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:52.896139",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:53.870657",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:54.792552",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:55.435928",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:56.483274",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:57.206242",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:58.204568",
+          "current_count": 3,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:58.959279",
+          "current_count": 2,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:36:59.639007",
+          "current_count": 0,
+          "total_unique": 7
+        },
+        {
+          "timestamp": "2025-06-07T11:37:00.581846",
+          "current_count": 3,
+          "total_unique": 8
+        }
+      ],
+      "statistics": {
+        "max_concurrent_people": 18,
+        "avg_people_per_minute": 346.55172413793105,
+        "total_monitoring_time": 70.43057012557983,
+        "fall_incidents_today": 5
+      },
+      "session_end_time": "2025-06-07T11:36:59.930846"
+    }
+  }
+}

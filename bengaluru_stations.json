@@ -1,0 +1,16 @@
+{
+  "stations": {
+    "Nadaprabhu_Kempegowda_Station_Majestic": {
+      "station_id": "ST001",
+      "gates": ["G1", "G2", "G3", "G4"]
+    },
+    "MG_Road": {
+      "station_id": "ST002",
+      "gates": ["G1", "G2"]
+    },
+    "Yeshwanthpur": {
+      "station_id": "ST003",
+      "gates": ["G1", "G2"]
+    }
+  }
+}

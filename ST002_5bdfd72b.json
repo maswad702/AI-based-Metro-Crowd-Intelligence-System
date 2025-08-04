@@ -1,0 +1,29 @@
+{
+  "station_id": "ST002",
+  "station_name": "MG_Road",
+  "session_id": "5bdfd72b",
+  "processing_status": "completed",
+  "active_gate": "G1",
+  "session_start": "2025-06-07T22:14:38.588901",
+  "gates": {
+    "G1": {
+      "status": "completed",
+      "timestamp": "2025-06-07T22:14:38.588901",
+      "current_count": 14,
+      "total_unique": 14,
+      "fall_incidents_today": 0,
+      "last_updated": "2025-06-07T22:15:24.145901",
+      "fall_history": []
+    },
+    "G2": {
+      "status": "waiting",
+      "timestamp": "2025-06-07T22:14:38.588901",
+      "current_count": 0,
+      "total_unique": 0,
+      "fall_incidents_today": 0,
+      "last_updated": "2025-06-07T22:14:38.588901",
+      "fall_history": []
+    }
+  },
+  "session_end": "2025-06-07T22:15:23.802905"
+}
